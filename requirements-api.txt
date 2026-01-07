@@ -1,0 +1,8 @@
+flask
+flask-cors
+librosa
+soundfile
+numpy
+pillow
+scikit-image
+tensorflow
