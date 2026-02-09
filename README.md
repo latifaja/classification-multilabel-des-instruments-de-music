@@ -1,5 +1,5 @@
 # Architecture du projet
-![alt text](image.png)
+![alt text](imageArchitecture.png)
 
 # API Flask pour tester le modèle
 
