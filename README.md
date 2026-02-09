@@ -1,3 +1,6 @@
+# Architecture du projet
+![alt text](image.png)
+
 # API Flask pour tester le modèle
 
 ## Installation
